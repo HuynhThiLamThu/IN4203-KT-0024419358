@@ -3,7 +3,7 @@
 > Ứng dụng mẫu tìm kiếm, so sánh và ước tính chi phí đặt homestay tại Đồng Tháp.
 
 **Môn học:** IN4203 · **Đề:** Kiểm tra thực hành số 01  
-**Sinh viên:** Huỳnh Thị Lâm Thư · **MSSV:** 0024419358 · **Lớp:** HCNTT24E-IT
+**Sinh viên:** Huỳnh Thị Lâm Thư · **MSSV:** 0024419358 · **Lớp:** ĐHCNTT24E-IT
 
 ## Giao diện
 
