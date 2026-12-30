@@ -2,7 +2,7 @@
 
 - Họ và tên: Huỳnh Thị Lâm Thư
 - MSSV: 0024419358
-- Lớp: HCNTT24E-IT
+- Lớp: ĐHCNTT24E-IT
 
 ## Phần 1. Chức năng đã làm
 
