@@ -1,13 +1,18 @@
 Lưu ảnh chụp màn hình vào thư mục này.
 
-HomeScreens:
-![img.png](img.png)
+## Giao diện
 
-Detail: 
-![img_1.png](img_1.png)
+| Danh sách | Chi tiết |
+| --- | --- |
+| <img src="MinhChung/img.png" width="260" alt="Danh sách homestay" /> | <img src="MinhChung/img_1.png" width="260" alt="Chi tiết homestay" /> |
 
-Booking: 
-![img_2.png](img_2.png)
-![img_3.png](img_3.png)
-![img_4.png](img_4.png)
+<details>
+<summary>Xem thêm ảnh đặt phòng và xác nhận</summary>
+
+| Đặt phòng | Xác nhận | Kết quả |
+| --- | --- | --- |
+| <img src="MinhChung/img_2.png" width="220" alt="Biểu mẫu đặt phòng" /> | <img src="MinhChung/img_3.png" width="220" alt="Xác nhận đặt phòng" /> | <img src="MinhChung/img_4.png" width="220" alt="Kết quả đặt phòng" /> |
+
+</details>
+
 
